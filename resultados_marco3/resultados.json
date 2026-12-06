@@ -1,0 +1,113 @@
+{
+  "fonte": "Macko et al. (2023), tabela 11, coluna pt, treino en",
+  "diferenca": "XLM-RoBERTa-large menos mBERT",
+  "alpha": 0.05,
+  "n_pares": 8,
+  "observacoes_excluidas": 0,
+  "numero_testes_inferenciais": 2,
+  "descritiva": {
+    "mBERT": {
+      "n": 8,
+      "media": 0.7489874999999999,
+      "dp_amostral": 0.16044416418626314,
+      "mediana": 0.82315,
+      "minimo": 0.4721,
+      "maximo": 0.9124
+    },
+    "XLM-R": {
+      "n": 8,
+      "media": 0.7505375000000001,
+      "dp_amostral": 0.1304920680402781,
+      "mediana": 0.71465,
+      "minimo": 0.5897,
+      "maximo": 0.9281
+    },
+    "diferenca": {
+      "n": 8,
+      "media": 0.0015500000000000166,
+      "dp_amostral": 0.1117279220760351,
+      "mediana": -0.0009499999999999509,
+      "minimo": -0.13569999999999993,
+      "maximo": 0.22700000000000004
+    }
+  },
+  "t_pareado_planejado": {
+    "t": 0.0392387324662954,
+    "gl": 7,
+    "p_bilateral": 0.9697957046680243,
+    "diferenca_media": 0.0015500000000000166,
+    "ic95_diferenca_media": [
+      -0.09185688038577944,
+      0.09495688038577946
+    ],
+    "erro_padrao": 0.03950178567392329,
+    "d_z": 0.013872986906041112,
+    "rejeitar_H0": false
+  },
+  "sinais_alternativa_prevista": {
+    "positivos": 4,
+    "negativos": 4,
+    "empates": 0,
+    "p_bilateral": 1.0,
+    "mediana": -0.0009499999999999509,
+    "ic_mediana": [
+      -0.13569999999999993,
+      0.22700000000000004
+    ],
+    "cobertura_ic_mediana": 0.9921875,
+    "ordens": [
+      1,
+      8
+    ]
+  },
+  "diagnostico_descritivo": {
+    "q1": -0.07337500000000005,
+    "q3": 0.033725000000000005,
+    "cercas_tukey": [
+      -0.23402500000000012,
+      0.19437500000000008
+    ],
+    "geradores_fora_cercas": [
+      "opt-iml-max-1.3b"
+    ]
+  },
+  "analise_exploratoria_leave_one_out": [
+    {
+      "gerador_retirado": "alpaca-lora-30b",
+      "media_restante": 0.014985714285714309
+    },
+    {
+      "gerador_retirado": "gpt-3.5-turbo",
+      "media_restante": -0.0004714285714285592
+    },
+    {
+      "gerador_retirado": "gpt-4",
+      "media_restante": -0.0062714285714285545
+    },
+    {
+      "gerador_retirado": "llama-65b",
+      "media_restante": 0.01134285714285717
+    },
+    {
+      "gerador_retirado": "opt-66b",
+      "media_restante": -0.0019714285714285524
+    },
+    {
+      "gerador_retirado": "opt-iml-max-1.3b",
+      "media_restante": -0.030657142857142845
+    },
+    {
+      "gerador_retirado": "text-davinci-003",
+      "media_restante": 0.004285714285714297
+    },
+    {
+      "gerador_retirado": "vicuna-13b",
+      "media_restante": 0.021157142857142867
+    }
+  ],
+  "versoes": {
+    "numpy": "2.5.4",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.7"
+  }
+}

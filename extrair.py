@@ -1,9 +1,11 @@
-"""Extrai o recorte declarado da tabela 11 de Macko et al. (2023)."""
+
 import csv
 import hashlib
 from pathlib import Path
 
 from pypdf import PdfReader
+
+"""Extrai o recorte declarado da tabela 11 de Macko et al. (2023)."""
 
 dados = Path(__file__).resolve().parent / "dados"
 pdf = dados / "multitude.pdf"
