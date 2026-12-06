@@ -70,6 +70,4 @@ imputação no recorte. `analise.py` confere o teste t por fórmula independente
 da função de teste e grava os números com precisão completa. A figura para
 o artigo é apenas outra apresentação dos mesmos dados e do mesmo intervalo.
 
-O uso de ChatGPT/Codex para apoio à redação, ao código e à conferência da
-análise é declarado no artigo final. O autor deve revisar o conteúdo e saber
-explicar base, desenho, teste, pressupostos e interpretação antes da entrega.
+O uso de ChatGPT para apoio à redação e ao desenvolvimento do video de apresentação
